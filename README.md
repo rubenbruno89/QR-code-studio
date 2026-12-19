@@ -3,7 +3,7 @@
 Gerador de QR Code online, em um único arquivo HTML, sem build e sem backend. Personalize cores, padrões, logo e marca d'água, e baixe em **PNG** ou **SVG**.
 
 
-🔗 **Versão online:** [https://rubenbruno89.github.io/QR-code-studio/](https://rubenbruno89.github.io/QR-code-studio/
+🔗 **Versão online:** [https://rubenbruno89.github.io/QR-code-studio/](https://rubenbruno89.github.io/QR-code-studio/)
 
 ## Recursos
 
